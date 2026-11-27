@@ -1,0 +1,11 @@
+@import "./base.css";
+@import "./estrutura.css";
+@import "./inicio.css";
+@import "./hospitais.css";
+@import "./solicitacao.css";
+@import "./minhas-solicitacoes.css";
+@import "./assistente.css";
+@import "./configuracoes.css";
+@import "./login.css";
+
+@import './admin.css';

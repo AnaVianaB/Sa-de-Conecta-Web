@@ -1,0 +1,155 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #23354b;
+  background: #f5f8fc;
+  font-synthesis: none;
+  --accent: #2878c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f8fc;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Manrope, sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  color: #193754;
+  padding: 0 10px 28px;
+}
+
+.brand b {
+  color: var(--accent);
+}
+
+.brand-icon {
+  width: 37px;
+  height: 37px;
+  background: var(--accent);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  box-shadow: 0 5px 12px #2878c830;
+}
+
+.brand-icon svg {
+  width: 22px;
+}
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 23px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 9px;
+}
+
+.page-heading h1 {
+  font-family: Manrope, sans-serif;
+  font-size: 27px;
+  letter-spacing: -0.7px;
+  margin: 0;
+  color: #213850;
+  font-weight: 800;
+}
+
+.page-heading p {
+  margin: 7px 0 0;
+  color: #8b9caf;
+  font-size: 13px;
+}
+
+.date-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #e9eef5;
+  color: #8192a6;
+  border-radius: 9px;
+  padding: 9px 12px;
+  font-size: 11px;
+}
+
+.wave {
+  font-size: 18px;
+  color: #e9a64c;
+}
+
+.secondary,
+.outline-btn {
+  border: 1px solid #dce9f5;
+  background: #fff;
+  color: var(--accent);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.simple {
+  margin-bottom: 25px;
+}
+
+.page-search {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.chosen-check {
+  color: var(--accent);
+}
+
+.radio {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #cbd6e2;
+  border-radius: 50%;
+}
+
+.wide {
+  width: 100%;
+  padding: 13px;
+}

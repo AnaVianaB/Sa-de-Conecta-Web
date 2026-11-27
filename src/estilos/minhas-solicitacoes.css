@@ -1,0 +1,97 @@
+
+.requests-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #7e91a6;
+  font-size: 11px;
+  margin-bottom: 16px;
+}
+
+.empty-state {
+  background: #fff;
+  border: 1px solid #e9eef5;
+  border-radius: 14px;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.empty-icon {
+  width: 64px;
+  height: 64px;
+  background: #eaf3ff;
+  color: var(--accent);
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+}
+
+.empty-state h3 {
+  font-size: 15px;
+  color: #30465e;
+  margin: 0 0 7px;
+}
+
+.empty-state p {
+  font-size: 11px;
+  color: #97a8b9;
+  margin: 0 auto 20px;
+  max-width: 360px;
+  line-height: 1.6;
+}
+
+.request-list {
+  display: grid;
+  gap: 12px;
+}
+
+.request-card {
+  background: #fff;
+  border: 1px solid #e9eef5;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.request-card-title {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.request-card-title > div {
+  flex: 1;
+}
+
+.request-card-title h3 {
+  font-size: 13px;
+  margin: 0;
+  color: #344a62;
+}
+
+.request-card-title small {
+  font-size: 9px;
+  color: #9eacbc;
+  display: block;
+  margin-top: 4px;
+}
+
+.request-meta {
+  border-top: 1px solid #edf1f6;
+  margin-top: 14px;
+  padding-top: 13px;
+  display: flex;
+  gap: 25px;
+  color: #8396aa;
+  font-size: 10px;
+}
+
+.request-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.request-meta svg {
+  color: var(--accent);
+}

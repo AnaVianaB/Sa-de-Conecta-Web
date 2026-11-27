@@ -1,0 +1,235 @@
+
+.hamburger,
+.close-mobile,
+.mobile-brand,
+.mobile-overlay {
+  display: none;
+}
+
+/* Login screen */
+.login-wrap {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  background: white;
+}
+
+.login-side {
+  background: linear-gradient(145deg, #1766a8, #2c88d3);
+  padding: 34px 7vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+
+.login-side .brand {
+  color: #fff;
+  padding: 0;
+}
+
+.login-side .brand b {
+  color: #c7e5ff;
+}
+
+.login-art {
+  height: 380px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.art-orbit {
+  position: absolute;
+  border: 1px solid #ffffff30;
+  border-radius: 50%;
+}
+
+.orbit1 {
+  width: 310px;
+  height: 310px;
+}
+
+.orbit2 {
+  width: 230px;
+  height: 230px;
+  border-style: dashed;
+}
+
+.health-illustration {
+  width: 160px;
+  height: 160px;
+  border-radius: 45px;
+  background: #ffffff18;
+  border: 1px solid #ffffff38;
+  display: grid;
+  place-items: center;
+  position: relative;
+  color: #fff;
+}
+
+.health-illustration:after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border-radius: 36px;
+  border: 1px solid #ffffff28;
+}
+
+.plus {
+  position: absolute;
+  right: 18px;
+  top: 17px;
+  background: #fff;
+  color: #2c83c9;
+  border-radius: 9px;
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.float-card {
+  position: absolute;
+  background: #fff;
+  color: #31516d;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px #124b7d22;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+}
+
+.float-card svg {
+  color: #2878c8;
+}
+
+.float-card div {
+  display: grid;
+  gap: 4px;
+}
+
+.float-card b {
+  font-size: 10px;
+}
+
+.float-card small {
+  font-size: 9px;
+  color: #93a5b8;
+}
+
+.card-a {
+  right: 3%;
+  top: 52px;
+}
+
+.card-b {
+  left: 3%;
+  bottom: 45px;
+}
+
+.login-caption {
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+.login-caption h1 {
+  font-family: Manrope, sans-serif;
+  font-size: 37px;
+  line-height: 1.15;
+  margin: 0 0 14px;
+  letter-spacing: -1px;
+}
+
+.login-caption p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #d4eaff;
+  max-width: 380px;
+}
+
+.login-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 30px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 390px;
+}
+
+.login-box .eyebrow {
+  font-size: 10px;
+}
+
+.login-box h2 {
+  font-family: Manrope, sans-serif;
+  font-size: 27px;
+  margin: 8px 0;
+  color: #2d435b;
+}
+
+.login-box .muted {
+  margin: 0 0 28px;
+  font-size: 12px;
+}
+
+.login-box label {
+  display: block;
+  color: #455b72;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 15px 0 8px;
+}
+
+.login-box input {
+  width: 100%;
+  border: 1px solid #e3eaf2;
+  border-radius: 9px;
+  padding: 12px 13px;
+  font-size: 12px;
+  outline: 0;
+}
+
+.login-box input:focus {
+  border-color: #a8cee9;
+  box-shadow: 0 0 0 3px #2878c812;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  font-size: 10px;
+  font-weight: 700;
+  margin: 11px 0 20px;
+}
+
+.signup {
+  text-align: center;
+  color: #8b9caf;
+  font-size: 11px;
+  margin-top: 22px;
+}
+
+.signup a {
+  font-weight: 700;
+  margin-left: 5px;
+}
+
+.login-foot {
+  text-align: center;
+  font-size: 9px;
+  color: #a7b4c1;
+  margin-top: 40px;
+}
+
+.mobile-brand {
+  display: none;
+}

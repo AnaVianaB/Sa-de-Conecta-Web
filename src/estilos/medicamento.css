@@ -1,0 +1,193 @@
+
+/* Página de medicamentos */
+
+.med-page {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+    min-height: 100vh;
+  }
+  
+  /* Cabeçalho */
+  
+  .med-heading {
+    margin-bottom: 30px;
+  }
+  
+  .med-heading span {
+    color: #2878c8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  .med-heading h1 {
+    color: #172b4d;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 12px 0;
+  }
+  
+  .med-heading p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  
+  /* Área de pesquisa e filtros */
+  
+  .med-filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .med-filtros label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 220px;
+    padding: 12px 15px;
+    background-color: #ffffff;
+    border: 1px solid #dbe3ec;
+    border-radius: 12px;
+    color: #2878c8;
+    transition: 0.2s;
+  }
+  
+  .med-filtros label:focus-within {
+    border-color: #2878c8;
+    box-shadow: 0 0 0 3px rgba(40, 120, 200, 0.1);
+  }
+  
+  .med-filtros input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #172b4d;
+    font-size: 14px;
+  }
+  
+  .med-filtros input::placeholder {
+    color: #94a3b8;
+  }
+  
+  .med-filtros select {
+    padding: 13px 15px;
+    border: 1px solid #dbe3ec;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #172b4d;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+  }
+  
+  .med-filtros select:focus {
+    border-color: #2878c8;
+  }
+  
+  /* Aviso */
+  
+  .med-aviso {
+    color: #64748b;
+    font-size: 13px;
+    margin: 20px 0;
+    line-height: 1.5;
+  }
+  
+  /* Organização dos cards */
+  
+  .med-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  /* Card de medicamento */
+  
+  .med-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.2s;
+  }
+  
+  .med-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border-color: #bfdbfe;
+  }
+  
+  /* Nome e ícone */
+  
+  .med-card-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #2878c8;
+  }
+  
+  .med-card-top strong {
+    color: #172b4d;
+    font-size: 17px;
+    font-weight: 700;
+  }
+  
+  /* Informações do medicamento */
+  
+  .med-card p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  
+  .med-card p svg {
+    flex-shrink: 0;
+    color: #2878c8;
+  }
+  
+  /* Status da disponibilidade */
+  
+  .med-status {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  /* Disponível */
+  
+  .med-ok {
+    background-color: #dcfce7;
+    color: #166534;
+  }
+  
+  /* Indisponível */
+  
+  .med-no {
+    background-color: #fee2e2;
+    color: #991b1b;
+  }
+  
+  /* Consultar unidade */
+  
+  .med-wait {
+    background-color: #fef3c7;
+    color: #92400e;
+  }
